@@ -2,9 +2,9 @@
 
 **Ingeniero en Computación Inteligente | Apasionado por los Datos, Machine Learning y el Desarrollo de Software**
 
-Estudiante de 8.º semestre en la Universidad de Colima. Me dedico a resolver problemas complejos utilizando Inteligencia Artificial, con un fuerte enfoque en el impacto médico y social. Me considero un aprendiz perpetuo, buscando siempre optimizar tanto mi código como mi desarrollo personal. 🚀
+Estudiante de 8.º semestre en la Universidad de Colima. Me dedico a resolver problemas complejos utilizando Inteligencia Artificial, con un fuerte enfoque en el impacto médico y social. Me considero un aprendiz perpetuo, buscando siempre optimizar tanto mi código como mi desarrollo personal. 
 
-### 👨‍💻 Sobre Mí
+###  Sobre Mí
 
 * 🧠 **Mi enfoque principal:** Ciencia de Datos, Machine Learning y Redes Neuronales.
 * 🏥 **En qué estoy trabajando ahora:** Desarrollando mi tesis sobre **Clasificación Automatizada de Lesiones Mamarias**. Estoy creando una app web ligera para asistir a oncólogos en hospitales de recursos limitados, utilizando CNNs y visualización de mapas de calor.
@@ -27,14 +27,14 @@ Estudiante de 8.º semestre en la Universidad de Colima. Me dedico a resolver pr
 
 ### ⚡ Datos Rápidos
 
-* 👯 Busco colaborar en: **Proyectos Open Source de Machine Learning o AI aplicada a la salud.**
-* 💬 Pregúntame sobre: **Análisis de datos, entrenamiento de modelos preentrenados y Python.**
-* ⚡ Dato curioso: **Creo firmemente que el desarrollo físico y el crecimiento educativo van de la mano.**
+*  Busco colaborar en: **Proyectos Open Source de Machine Learning o AI aplicada a la salud.**
+*  Pregúntame sobre: **Análisis de datos, entrenamiento de modelos preentrenados y Python.**
+*  Dato curioso: **Creo firmemente que el desarrollo físico y el crecimiento educativo van de la mano.**
 
 ### 📫 ¡Conectemos!
 
 Puedes encontrarme por aquí para platicar sobre código, IA o posibles colaboraciones:
 
-* 💼 **LinkedIn:** [jorgefgama](https://www.linkedin.com/in/jorgefgama)
-* 📧 **Correo:** [jorgefgama25@gmail.com](mailto:jorgefgama25@gmail.com)
-* 📸 **Instagram:** [@jfermin_g](https://instagram.com/jfermin_g)
+*  **LinkedIn:** [jorgefgama](https://www.linkedin.com/in/jorgefgama)
+*  **Correo:** [jorgefgama25@gmail.com](mailto:jorgefgama25@gmail.com)
+*  **Instagram:** [@jfermin_g](https://instagram.com/jfermin_g)
